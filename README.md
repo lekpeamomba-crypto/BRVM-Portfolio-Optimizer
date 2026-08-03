@@ -2,7 +2,7 @@
 
 Application interactive d'optimisation de portefeuille (théorie moderne du portefeuille de Markowitz) appliquée à un échantillon de 9 valeurs cotées à la BRVM (Bourse Régionale des Valeurs Mobilières, zone UEMOA).
 
- **Démo Streamlit** : [lien à ajouter après déploiement]
+ **Démo Streamlit** :https://brvm-portfolio-optimizer-gutdzhldpjxpvhw4iu6ng7.streamlit.app/
 
 ---
 
