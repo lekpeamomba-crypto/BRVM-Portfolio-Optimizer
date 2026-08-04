@@ -31,7 +31,6 @@ Rendements **arithmétiques** (`pct_change()`), conformément à la formulation 
 ### Optimisation
 - Matrice de covariance annualisée (×252 jours de bourse)
 - **Simulation Monte Carlo** (10 000 portefeuilles à poids aléatoires normalisés) pour visualiser la frontière efficiente
-- Ratio de Sharpe calculé avec soustraction du taux sans risque : `(rendement - taux_sans_risque) / volatilité`
 
 ---
 
@@ -40,6 +39,7 @@ Rendements **arithmétiques** (`pct_change()`), conformément à la formulation 
 - **Optimum approché, pas exact** : l'allocation "optimale" affichée est le meilleur point trouvé parmi 10 000 simulations Monte Carlo, pas la solution analytique exacte (qui nécessiterait `scipy.optimize` avec descente de gradient sous contraintes). L'écart avec le véritable optimum est généralement faible mais non nul.
 - **Échantillon limité** : 9 titres sur ~45 cotés à la BRVM — pas représentatif de l'ensemble du marché.
 - **Pas de vente à découvert** : les poids sont contraints entre 0% et 100% (portefeuille long-only).
+- **Ratio de Sharpe** calculé sans soustraction du taux sans risque : `(rendement - taux_sans_risque) / volatilité`
 - **SICC comblé par ffill** : voir section ci-dessus.
 
 ---
