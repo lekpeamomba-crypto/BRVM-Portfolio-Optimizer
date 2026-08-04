@@ -28,7 +28,7 @@ SICC disposait de significativement moins de lignes de données que les 8 autres
 ### Rendements
 Rendements **arithmétiques** (`pct_change()`), conformément à la formulation originale de Markowitz (1952), qui travaille en rendements arithmétiques plutôt qu'en log-rendements.
 
-### Optimisation
+### Recherche du ratio optimal par simulation 
 - Matrice de covariance annualisée (×252 jours de bourse)
 - **Simulation Monte Carlo** (10 000 portefeuilles à poids aléatoires normalisés) pour visualiser la frontière efficiente
 
